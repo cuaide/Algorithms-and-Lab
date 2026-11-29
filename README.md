@@ -79,9 +79,3 @@ _, components, groups = model.scc_kosaraju(collect_steps=False)
 ```
 
 See the [Graph Explorer user guide](project/Algorithm-code/README.md) for the full controls and model API, and the [refactoring notes](project/Algorithm-code/REFACTORING.md) for the bugs that were fixed (e.g., duplicate BFS enqueues, undirected parent edges misclassified as back edges, recursion limits) and why.
-
-### Limitations
-
-- Deleting individual nodes or edges, saving/loading graphs, self-loops, and parallel edges are not supported.
-- Algorithms run synchronously on the UI thread, and per-step snapshots grow with graph size.
-- Edge colors show the final classification rather than being revealed progressively during playback.
