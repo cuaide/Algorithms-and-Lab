@@ -34,6 +34,23 @@ The main project is **Graph Explorer**, a desktop application that visualizes cl
 - **SCC**: partitions a directed graph into groups of mutually reachable nodes using **Kosaraju's algorithm**.
 - Neighbors are explored in ascending node-ID order, so the same graph always gives the same result.
 
+### Screenshots
+
+| BFS | DFS with edge types |
+| --- | --- |
+| ![BFS from A on an undirected graph: traversal order A, B, C, D, E, F](docs/screenshots/bfs.png) | ![DFS from A on a directed graph: tree edges A→B, A→C, C→D, D→E and forward edge A→D](docs/screenshots/dfs_edge_types.png) |
+| Undirected graph, start node A. Visit order A → B → C → D → E → F. | Directed graph, start node A. Tree edges (green) A→B, A→C, C→D, D→E; forward edge (blue) A→D. |
+
+| Topological sort: cycle detected | SCC (Kosaraju) on the same graph |
+| --- | --- |
+| ![Topological sort rejects a cyclic graph: back edge C→A](docs/screenshots/topo_cycle_detected.png) | ![SCC groups {A, B, C}, {D}, {E}](docs/screenshots/scc_kosaraju.png) |
+| DFS finds the back edge C→A (orange), so the graph is not a DAG and no order is produced. C→E is a forward edge. | The cycle A→B→C→A forms one component; D and E are singleton components. |
+
+| Topological sort: cross edges |
+| --- |
+| ![Topological sort with back edge C→A and cross edges D→A, E→C](docs/screenshots/topo_cross_edges.png) |
+| DFS over the whole graph classifies A→B, B→C as tree edges, C→A as a back edge, and D→A, E→C (gray) as cross edges. |
+
 ### Algorithm Summary
 
 All traversals are implemented in [`graph_model.py`](project/Algorithm-code/graph_model.py) on adjacency lists, independently of the GUI.
