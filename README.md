@@ -34,7 +34,6 @@ The main project is **Graph Explorer**, a desktop application that visualizes cl
 - **SCC**: partitions a directed graph into groups of mutually reachable nodes using **Kosaraju's algorithm**.
 - Neighbors are explored in ascending node-ID order, so the same graph always gives the same result.
 
-### Screenshots
 
 | BFS | DFS with edge types |
 | --- | --- |
