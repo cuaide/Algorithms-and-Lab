@@ -15,7 +15,7 @@ The main project is **Graph Explorer**, a desktop application that visualizes cl
 | [`project/Algorithm-code/`](project/Algorithm-code/) | Graph Explorer (PySide6 GUI + Qt-independent graph model) |
 | [`Assignment_01/`](./Assignment_01/) | CSV record sorting (insertion & merge sort), selection sort pseudocode & analysis, sorting algorithm runtime comparison, priority queue applications | 
 | [`Assignment_02/`](Assignment_02/) | Linked list implementation |
-| [`Assignment_03/`](Assignment_03/), [`BST_and_HashTable.ipynb`](BST_and_HashTable.ipynb) | Binary search tree (insert / delete / transplant) and hash table |
+| [`Assignment_03/`](Assignment_03/) | Binary search tree (insert / delete / transplant) and hash table |
 | [`Assignment_04/`](Assignment_04/) | Single-source shortest paths: Dijkstra and Bellman-Ford |
 
 ## Graph Explorer
